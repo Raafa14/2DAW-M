@@ -1,165 +1,613 @@
+/* =====================================
+   RESET Y CONFIGURACIÓN BASE
+   ===================================== */
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-/* Fuente Regular (peso normal: 400) */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  src: url('fonts/PlusJakartaSans-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
+html {
+    scroll-behavior: smooth; /* Desplazamiento suave al pulsar enlaces del menú */
 }
 
-/* Fuente Bold (negrita: 700) */
+/* Fuentes locales */
 @font-face {
-  font-family: 'Plus Jakarta Sans';
-  src: url('fonts/PlusJakartaSans-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
+    font-family: 'Plus Jakarta Sans';
+    src: url('fonts/PlusJakartaSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
 }
 
-/* Fuente ExtraBold (extra negrita: 800) */
 @font-face {
-  font-family: 'Plus Jakarta Sans';
-  src: url('fonts/PlusJakartaSans-ExtraBold.ttf') format('truetype');
-  font-weight: 800;
-  font-style: normal;
+    font-family: 'Plus Jakarta Sans';
+    src: url('fonts/PlusJakartaSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
 }
-/* Variables */
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('fonts/PlusJakartaSans-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+/* Variables globales de color */
 :root {
+    --color-primary: #e11d48;
+    --color-secondary: #3b5bfd;
+    --color-bg-light: #f0f0f0;
+    --color-white: #ffffff;
     --gradient1: linear-gradient(150deg, #e11d48 5%, #3b5bfd 90%);
 }
-/* ------------------------------------- */
-/* Clases Reutilizables */
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-/* ------------------------------------- */
-/* Estilos generales */
+
+/* =====================================
+   TIPOGRAFÍA Y CLASES REUTILIZABLES
+   ===================================== */
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #333;
 }
+
 p, h1, h2, h3 {
     line-height: 1.6;
 }
-p {
-    font-size: 1rem;
-}
-h1 {
-    font-size: 2.25rem;
-    font-weight: 800;
-}
-h2 {
-    font-size: 1.75rem;
-    font-weight: 700;
-}
-h3 {
-    font-size: 1.15rem;
-    font-weight: 700;
-}
-/* ------------------------------------- */
 
-/* Tamaño imagen */
+p { font-size: 1rem; }
+h1 { font-size: 2.25rem; font-weight: 800; }
+h2 { font-size: 1.75rem; font-weight: 700; }
+h3 { font-size: 1.15rem; font-weight: 700; }
+
+.section__title {
+    color: var(--color-primary);
+    margin: 50px 0 35px 0;
+    text-align: center;
+}
+
+/* Control uniforme de imágenes de tarjetas y portfolio */
 .img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Recorta sin deformar */
+    display: block;
+    border-radius: 10px;
+}
+
+/* Imágenes vectoriales (SVG) sin recorte fijo */
+.img__hero,
+.img__illustration {
     width: 100%;
     max-width: 24rem;
     display: block;
 }
-/* ------------------------------------- */
-.hero {
-    flex: 1;
-}
-/* Ponemos a todos esos flex que nos hace falta */
-.header, .header__container, .header__hero, .nav, .section__about, .about__us, .hero__text {
-    display: flex;
-}
 
-/* Header en orden */
+/* =====================================
+   HEADER Y NAVEGACIÓN
+   ===================================== */
 .header {
+    display: flex;
     flex-direction: column;
     background: var(--gradient1);
 }
-.fa-code {
-    color: white;
-    margin-top: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.342);
-    padding: 10px;
-    border-radius: 7px;
-    background-color: #fff1f342;
-}
-.hero__logo {
-    flex: 1;
-    margin-bottom: 20px;
-}
-
-.hero__text{
-    flex-direction: column;
-    flex: 1;
-    gap: 20px;
-}
-
-.hero__title {
-    border: 1px solid rgba(255, 255, 255, 0.342);
-    padding: 7px;
-    width: 300px;
-    text-align: center;
-    border-radius: 35px;
-    background-color: #fff1f342;
-}
 
 .header__container {
+    display: flex;
     flex-direction: column;
     align-items: center;
     gap: 15px;
 }
 
+.fa-code {
+    color: var(--color-white);
+    margin-top: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    padding: 10px;
+    border-radius: 7px;
+    background-color: rgba(255, 241, 243, 0.25);
+}
+
 .nav {
+    display: flex;
     flex-direction: column;
     align-items: center;
-    list-style: none;
     gap: 15px;
     margin-bottom: 20px;
 }
 
 .nav__item {
     text-decoration: none;
-    font-weight:700;
+    font-weight: 700;
+}
+
+.header__text {
+    color: var(--color-white);
 }
 
 .header__hero {
+    display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 15px;
-    margin-bottom: 50px;
+    margin: 15px 15px 50px 15px;
 }
-.header__text {
-    color: white;
+
+.hero__logo {
+    margin-bottom: 20px;
 }
+
+.hero__text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero__title {
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    padding: 7px 15px;
+    width: fit-content;
+    border-radius: 35px;
+    background-color: rgba(255, 241, 243, 0.25);
+    font-size: 0.85rem;
+}
+
 .hero__link {
-    border: 0px solid;
-    background-color:  #fff1f3;
-    width: 100px;
+    background-color: #fff1f3;
+    width: 120px;
     text-align: center;
     padding: 10px;
     border-radius: 30px;
     text-decoration: none;
     font-size: 14px;
-    color: #3b5bfd;
-    font-weight: 600;
+    color: var(--color-secondary);
+    font-weight: 700;
 }
-/* ----------------------------- */
 
+/* =====================================
+   SECCIÓN SOBRE NOSOTROS
+   ===================================== */
 .section__about {
+    display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding: 0 20px;
     gap: 25px;
 }
+
 .about__us {
+    display: flex;
     flex-direction: column;
     gap: 20px;
+    max-width: 650px;
+}
+
+.about__btn {
+    width: 120px;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 700;
+    align-self: center;
+    cursor: pointer;
+}
+
+.about__img {
+    margin-bottom: 50px;
+}
+
+/* =====================================
+   SECCIÓN PLANES DE FORMACIÓN
+   ===================================== */
+.section__plans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg-light);
+    padding: 0 20px 50px 20px;
+}
+
+.cards__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 10px;
+    overflow: hidden; /* Recorta las esquinas superiores de la foto */
+    background-color: var(--color-white);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding-bottom: 30px;
+}
+
+/* Quitamos el redondeado inferior de la foto dentro de la tarjeta */
+.cards .img {
+    border-radius: 0;
+}
+
+.card__description {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 25px 20px 0 20px;
+    flex: 1; /* Hace que todas las descripciones ocupen el alto disponible */
+}
+
+.card__title {
+    color: var(--color-secondary);
+}
+
+.card__btn {
+    width: 200px;
+    padding: 13px;
+    border-radius: 25px;
+    border: none;
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-weight: 700;
+    margin-top: auto; /* Empuja el botón siempre al fondo de la tarjeta */
+    cursor: pointer;
+}
+
+/* =====================================
+   FRANJA CORAL INTERMEDIA
+   ===================================== */
+.section__space {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-primary);
+    padding: 50px 20px;
+    color: var(--color-white);
+    text-align: center;
+}
+
+/* =====================================
+   SECCIÓN NUESTRO TRABAJO (PORTFOLIO)
+   ===================================== */
+.section__work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 50px 20px;
+}
+
+.work__imgs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.imgs {
+    flex: 1 1 45%; /* 2 columnas en móvil y tablet */
+}
+
+/* =====================================
+   SECCIÓN SOMOS EXPERTOS EN (SKILLS)
+   ===================================== */
+.section__skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg-light);
+    padding: 0 20px 50px 20px;
+}
+
+.skills__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    max-width: 450px; /* Fuerza 3 arriba y 1 abajo en móvil, igual que la maqueta */
+}
+
+.skill__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 90px;
+}
+
+.skill__icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.skill__name {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #555;
+}
+
+/* =====================================
+   SECCIÓN CONTACTO (FORMULARIO)
+   ===================================== */
+.section__contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 60px 20px;
+    background-color: var(--color-white);
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form__label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #444;
+}
+
+.form__input,
+.form__textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit; /* Hereda Plus Jakarta Sans */
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.form__input:focus,
+.form__textarea:focus {
+    border-color: var(--color-secondary);
+}
+
+.form__textarea {
+    resize: vertical; /* Permite estirar solo hacia abajo */
+}
+
+.form__btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* =====================================
+   FOOTER
+   ===================================== */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 50px 20px;
+    gap: 25px;
+}
+
+.footer__illustration {
+    width: 160px;
+    display: block;
+}
+
+.footer__title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 15px;
+}
+
+.social__link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%; /* Crea los círculos blancos finos de la captura */
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 1rem;
+}
+/* =====================================
+   MEDIA QUERY: TABLET Y ESCRITORIO (768px)
+   ===================================== */
+@media (min-width: 768px) {
+
+    /* Tipografía Desktop según mini-guía */
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2.1rem;
+    }
+
+    /* Header: barra superior horizontal (logo a la izquierda, menú a la derecha) */
+    .header__container {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px 0;
+    }
+
+    .fa-code {
+        margin-top: 0;
+    }
+
+    .nav {
+        flex-direction: row;
+        margin-bottom: 0;
+        gap: 30px;
+    }
+
+    /* Hero: texto a la izquierda e imagen a la derecha */
+    .header__hero {
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+        width: 90%;
+        max-width: 1200px;
+        margin: 40px auto 70px auto;
+        gap: 40px;
+    }
+
+    .hero__logo {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 0;
+    }
+
+    .hero__text {
+        flex: 1;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    /* Sobre nosotros: texto e ilustración en fila */
+    .section__about {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 0;
+    }
+
+    .section__about .section__title {
+        width: 100%; /* El título ocupa todo el ancho arriba */
+    }
+
+    .about__us {
+        flex: 1;
+        align-items: flex-start;
+    }
+
+    .about__btn {
+        align-self: flex-start;
+    }
+
+    .about__img {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 0;
+    }
+
+    /* Planes de formación: tarjetas en fila */
+    .cards__container {
+        max-width: 1200px;
+        flex-wrap: nowrap; /* Las 3 tarjetas alineadas horizontalmente */
+        align-items: stretch;
+    }
+
+    .cards {
+        flex: 1;
+    }
+
+    /* Nuestro trabajo (Galería): 3 columnas de aspecto 1/1 */
+    .work__imgs {
+        max-width: 1200px;
+        gap: 20px;
+    }
+
+    .imgs {
+        flex: 1 1 30%; /* Caben 3 imágenes por fila (2 filas de 3) */
+    }
+
+    /* Somos expertos en: los 4 iconos en una sola línea */
+    .skills__container {
+        max-width: 1200px;
+        flex-wrap: nowrap;
+        gap: 60px;
+    }
+
+    /* Contacto: formulario un poco más ancho */
+    .contact__form {
+        max-width: 600px;
+    }
+}
+
+
+
+/* Contenedor general solicitado en la guía */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Imágenes de la galería cuadradas (relación 1/1) */
+.work__imgs .img {
+    height: auto;
+    aspect-ratio: 1 / 1;
+}
+
+/* Anchura máxima de la imagen del footer según guía */
+.footer__illustration {
+    width: 100%;
+    max-width: 12rem;
+    display: block;
+}
+
+
+
+
+/* =====================================
+   MEDIA QUERY: DESKTOP AMPLIO (1024px)
+   ===================================== */
+@media (min-width: 1024px) {
+
+    .header__hero {
+        gap: 60px;
+        padding: 30px 0;
+    }
+
+    .skills__container {
+        gap: 90px;
+    }
+
+    .skill__icon {
+        width: 75px;
+        height: 75px;
+    }
+
+    .footer {
+        padding: 70px 20px;
+    }
 }

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Curso Desarrollo FrontEnd</title>
     <link rel="stylesheet" href="ejercicio8.css">
     <script src="https://kit.fontawesome.com/9982b85b03.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
 
     <header class="header">
-
         <div class="header__container">
             <i class="fa-solid fa-code header__logo"></i>
             <nav class="nav">
@@ -23,7 +24,7 @@
 
         <div class="header__hero">
             <div class="hero__logo">
-                <img src="assets/dev.svg" class="img">
+                <img src="assets/dev.svg" alt="Ilustración desarrollo" class="img__hero">
             </div>
             <div class="header__text hero__text">
                 <p class="header__text hero__title">FORMACIÓN ESPECIALIZADA DAW</p>
@@ -32,31 +33,157 @@
                 <a class="hero__link" href="#planes">Ver planes</a>
             </div>
         </div>
-
     </header>
+
     <main class="main">
 
+        <!-- Sobre nosotros -->
         <section class="section__about">
-
+            <h2 class="section__title">¿Quienes somos?</h2>
             <div class="about__us">
-                <h2 class="about__title">¿Quienes somos?</h2>
                 <p class="about__text">
                     Somos un equipo de desarrolladores y docentes especializados
-                    en tecnologias web modernas. 
-                    Formamos a futuros profesionales del desarrollo 
-                    FrontEnd mediante proyectos reales, buenas prácticas 
+                    en tecnologias web modernas.
+                    Formamos a futuros profesionales del desarrollo
+                    FrontEnd mediante proyectos reales, buenas prácticas
                     de accesibilidad y arquitectura CSS escalable.
                 </p>
-                <button>Leer Más</button>
+                <button class="about__btn">Leer Más</button>
             </div>
 
             <div class="about__img">
-                <img src="assets/people.svg" class="img">
+                <img src="assets/people.svg" alt="Equipo docente" class="img__illustration">
             </div>
+        </section>
 
+        <!-- Section de planes -->
+        <section id="planes" class="section__plans">
+            <h2 class="section__title">Planes de formación</h2>
+            
+            <div class="cards__container">
+                <div class="cards">
+                    <div class="card__img">
+                        <img src="assets/card1.jpg" alt="Plataforma digital" class="img">
+                    </div>
+                    <div class="card__description">
+                        <h3 class="card__title">Plataforma educativa digital</h3>
+                        <p class="card__text">
+                            Acceso ilimitado 24/7 a laboratorios
+                            interactivos, repositorios de codigo
+                            comentados.
+                        </p>
+                        <button class="card__btn">Inscribirme</button>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <div class="card__img">
+                        <img src="assets/card2.jpg" alt="Clases online" class="img">
+                    </div>
+                    <div class="card__description">
+                        <h3 class="card__title">Clases 100% online o semipresenciales</h3>
+                        <p class="card__text">
+                            Elige la modalidad que mejor se adapte a tu ritmo sesiones en directo.
+                        </p>
+                        <button class="card__btn">Inscribirme</button>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <div class="card__img">
+                        <img src="assets/card3.jpg" alt="Tutorías" class="img">
+                    </div>
+                    <div class="card__description">
+                        <h3 class="card__title">Tutorias personalizadas y cursos intensivos</h3>
+                        <p class="card__text">
+                            Acceso ilimitado 24/7 a laboratorios
+                            interactivos, repositorios de codigo
+                            comentados.
+                        </p>
+                        <button class="card__btn">Inscribirme</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section del centro en color coral -->
+        <section class="section__space">
+            <h3 class="space__center">Hacemos tu sueño realidad</h3>
+        </section>
+
+        <!-- Section Nuestro trabajo -->
+        <section id="portfolio" class="section__work">
+            <h2 class="section__title">Nuestro trabajo</h2>
+            <div class="work__imgs">
+                <div class="imgs"><img src="assets/img1.jpg" alt="Proyecto 1" class="img"></div>
+                <div class="imgs"><img src="assets/img2.jpg" alt="Proyecto 2" class="img"></div>
+                <div class="imgs"><img src="assets/img3.jpg" alt="Proyecto 3" class="img"></div>
+                <div class="imgs"><img src="assets/img4.jpg" alt="Proyecto 4" class="img"></div>
+                <div class="imgs"><img src="assets/img5.jpg" alt="Proyecto 5" class="img"></div>
+                <div class="imgs"><img src="assets/img6.jpg" alt="Proyecto 6" class="img"></div>
+            </div>
+        </section>
+
+        <!-- NUEVA SECTION 1: Somos expertos en -->
+        <section class="section__skills">
+            <h2 class="section__title">Somos expertos en:</h2>
+            <div class="skills__container">
+                <div class="skill__item">
+                    <img src="assets/html-5.svg" alt="HTML5" class="skill__icon">
+                    <p class="skill__name">HTML5</p>
+                </div>
+                <div class="skill__item">
+                    <img src="assets/css-3.svg" alt="CSS3" class="skill__icon">
+                    <p class="skill__name">CSS3</p>
+                </div>
+                <div class="skill__item">
+                    <img src="assets/javascript.svg" alt="JavaScript" class="skill__icon">
+                    <p class="skill__name">JavaScript</p>
+                </div>
+                <div class="skill__item">
+                    <img src="assets/react.svg" alt="React" class="skill__icon">
+                    <p class="skill__name">React</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NUEVA SECTION 2: Contacto -->
+        <section id="contacto" class="section__contact">
+            <h2 class="section__title">Contacto</h2>
+            <form class="contact__form" action="#">
+                <div class="form__group">
+                    <label for="nombre" class="form__label">Nombre</label>
+                    <input type="text" id="nombre" class="form__input" placeholder="Tu nombre completo" required>
+                </div>
+
+                <div class="form__group">
+                    <label for="email" class="form__label">Email</label>
+                    <input type="email" id="email" class="form__input" placeholder="nombre@ejemplo.com" required>
+                </div>
+
+                <div class="form__group">
+                    <label for="mensaje" class="form__label">Mensaje</label>
+                    <textarea id="mensaje" class="form__textarea" rows="4" placeholder="Escribe aquí tu consulta sobre los planes de formación..." required></textarea>
+                </div>
+
+                <button type="submit" class="form__btn">Enviar</button>
+            </form>
         </section>
 
     </main>
+
+    <!-- NUEVO FOOTER -->
+    <footer class="footer">
+        <div class="footer__img">
+            <img src="assets/mail.svg" alt="Ilustración contacto" class="footer__illustration">
+        </div>
+        <h3 class="footer__title">Síguenos</h3>
+        <div class="footer__socials">
+            <a href="#" class="social__link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social__link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social__link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
 
 </body>
 </html>
