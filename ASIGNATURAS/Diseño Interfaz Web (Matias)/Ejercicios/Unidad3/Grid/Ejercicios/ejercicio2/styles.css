@@ -21,16 +21,19 @@ body {
 .card__content {
   background-color: #2b3a32;
   color: #fff;
-  padding: 2.5rem 2rem;
+  padding: 30px;
   display: grid;
   gap: 1.25rem;
   min-height: 250px;
-  justify-items: start;
   z-index: 1; 
 }
 
+.btn {
+  width: 45%;
+}
+
 .card__img {
-    min-height: 300px;
+    min-height: 350px;
 }
 
 .card__content p {
@@ -55,19 +58,19 @@ body {
 
 @media (min-width: 425px) {
   .card {
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     align-items: center;
   }
 
   .card img {
-    grid-column: 1 / 10; 
+    grid-column: 1 / 5; 
     grid-row: 1;
+    min-height: 450px;
   }
 
   .card__content {
     grid-column: 4 / -1; 
     grid-row: 1;
-    margin-block: 2rem; 
   }
 }
 

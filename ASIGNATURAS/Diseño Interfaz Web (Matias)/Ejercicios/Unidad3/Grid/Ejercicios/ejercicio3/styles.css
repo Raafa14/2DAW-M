@@ -2,7 +2,10 @@
     box-sizing: border-box;
     margin: 0;
 }
-
+:root {
+    --azul: rgb(96, 96, 216);
+    --gradient: linear-gradient(160deg, rgb(96, 96, 216) 50%, white 50%);
+}
 body {
     min-height: 100vh;
     font-family: system-ui, sans-serif;
@@ -24,7 +27,7 @@ body {
     width: 100%;
     height: 100%;
     display: block;
-    background: linear-gradient(160deg, rgb(96, 96, 216) 50%, white 50%);
+    background: var(--gradient);
 }
 
 .contact__content {
@@ -39,6 +42,14 @@ body {
 
 .contact__title {
     font-size: 2rem;
+}
+.contact__title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: var(--azul);
+    margin-top: 15px;
 }
 
 .contact__form {
@@ -86,6 +97,6 @@ body {
         justify-self: start;
     }
     .contact__img {
-        background: linear-gradient(290deg, rgb(96, 96, 216) 50%, white 50%);
+        background: linear-gradient(285deg, rgb(96, 96, 216) 50%, white 50%);
     }
 }

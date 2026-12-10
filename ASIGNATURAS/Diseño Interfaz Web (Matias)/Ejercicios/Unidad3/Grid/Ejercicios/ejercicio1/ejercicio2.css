@@ -9,7 +9,7 @@ body {
 .container {
     margin: 0 auto;
     display: grid;
-    height: 800px;
+    height: 700px;
     max-width: 800px;
     width: 90%;
     grid-template-columns: 1fr;
