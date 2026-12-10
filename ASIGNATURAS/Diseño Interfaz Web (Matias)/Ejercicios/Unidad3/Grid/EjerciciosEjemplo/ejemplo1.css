@@ -1,0 +1,47 @@
+.container {
+    border-radius: 15px;
+    outline: 2px solid black;
+    height: 600px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background-color: rgb(2, 53, 35);
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas: "h h h h h"
+                         "m m m c ."
+                         "m m m a a"
+                         "f f f f f";
+}
+.item {
+    border: 2px solid white;
+    text-align: center;
+    line-height: 100px;
+    font-weight: 700;
+    border-radius: 15px;
+}
+.item1 {
+    background-color: aqua;
+    grid-area: h;
+}
+.item2 {
+    background-color: brown;
+    color: white;
+    grid-area: m;
+}
+.item3 {
+    background-color: chocolate;
+    grid-area: a;
+}
+.item4 {
+    background-color: cornflowerblue;
+    grid-area: f;
+}
+.item5 {
+    background-color: blue;
+    color: white;
+    grid-area: c;
+}

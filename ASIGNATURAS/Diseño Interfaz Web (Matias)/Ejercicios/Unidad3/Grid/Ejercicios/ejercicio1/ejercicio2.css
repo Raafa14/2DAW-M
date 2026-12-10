@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(to right, rgba(255, 166, 0, 0.575) 20%, rgba(0, 0, 255, 0.555) 80%);
+}
+.container {
+    margin: 0 auto;
+    display: grid;
+    height: 800px;
+    max-width: 800px;
+    width: 90%;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+    border: 1px solid black;
+    grid-template-areas: "h"
+                         "n"
+                         "s"
+                         "m"
+                         "ss"
+                         "f";
+}
+.item {
+    /* height: 100px; */
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    border: 1px solid black;
+}
+.header {
+    grid-area: h;
+    background-color: rgb(73, 159, 187);
+}
+.nav {
+    grid-area: n;
+    background-color: orange;
+}
+.sidebar {
+    grid-area: s;
+    background-color: cadetblue;
+}
+.main {
+    grid-area: m;
+    background-color: darkred;
+}
+.sidebar2 {
+    grid-area: ss;
+    background-color: blue;
+}
+.footer {
+    grid-area: f;
+    background-color: purple;
+}
+@media screen and (min-width:768px) {
+    .container {
+        gap: 10px;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(8, 1fr);
+        /* grid-template-areas: "h h h h h h h h h"
+                             "s s n n n n n n n"
+                             "s s m m m m m ss ss"
+                             "s s m m m m m ss ss"
+                             "s s m m m m m ss ss"
+                             "s s m m m m m ss ss"
+                             "s s m m m m m ss ss"
+                             "f f f f f f f ss ss"; */
+        grid-template-areas: "h h h h"
+                             "s n n n"
+                             "s m m ss"
+                             "s m m ss"
+                             "s m m ss"
+                             "s m m ss"
+                             "s m m ss"
+                             "f f f ss";
+    }
+}
