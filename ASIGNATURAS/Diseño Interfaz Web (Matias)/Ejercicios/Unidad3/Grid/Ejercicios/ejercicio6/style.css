@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Variables */
+:root {
+    --rosa: #C6426E;
+    --morado: #642B73;
+    --amarillo: #FFCE00;
+    --azul: #009DFF;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+}
+/* Añadir existentes */
+@font-face {
+    font-family: 'Staatliches';
+    src: url('./fonts/Staatliches-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+/* Añadir existentes */
+@font-face {
+    font-family: 'Noto Sans TC';
+    src: url('./fonts/NotoSansTC-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+/* Fuente secundaria para el texto general */
+body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background-color: var(--azul);
+}
+/* Fuente principal (todo en mayúsculas) para títulos o elementos destacados */
+h1, h2, h3, .titulo-principal {
+    font-family: 'Staatliches', sans-serif;
+}
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* ------------------------------- */
+/* HEADER */
+/* ------------------------------- */
+.container {
+    margin: 0 auto;
+}
+.header__container {
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+}
+.header__img {
+    padding: 25px;
+}
+.header__nav {
+    background-color: var(--morado);
+    width: 100%;
+    padding: 15px;
+    justify-items: center;
+}
+.nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    text-align: center;
+    gap: 5px;
+}
+.nav__item {
+    text-decoration: none;
+}
+.item1 {
+    color: var(--amarillo);
+}
+.item2 {
+    color: var(--blanco);
+}
+.icono1 {
+    color: var(--blanco);
+    margin: 5px;
+    margin-left: 5px;
+}
+/* ------------------------------- */
+/* ------------------------------- */
+
+/* Main */
+
+/* ------------------------------- */
+.titulo-principal {
+    color: var(--amarillo);
+    text-align: center;
+    margin: 20px;
+}
+.articles__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+.article__img {
+    width: 240px;
+}
+.card {
+   width: 250px; 
+   background-color: var(--morado);
+   padding: 5px;
+   margin: 0 auto;
+}
+.article__description {
+    display: grid;
+    padding: 10px;
+}
+.article__title {
+    text-align: center;
+    color: var(--blanco);
+}
+.article__price {
+    text-align: center;
+    color: var(--amarillo);
+}
