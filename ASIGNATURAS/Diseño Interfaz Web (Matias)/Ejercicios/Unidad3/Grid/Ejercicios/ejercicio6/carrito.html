@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Store - Producto</title>
+    <script src="https://kit.fontawesome.com/9982b85b03.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container container">
+            <figure class="header__figure">
+                <img src="img/logo.png" alt="Logo Frontend Store" class="header__logo">
+            </figure>
+            <div class="header__nav">
+                <nav class="nav">
+                    <a href="index.html" class="nav__item">
+                        <span class="nav__text">Tienda</span>
+                    </a>
+                    <a href="nosotros.html" class="nav__item">
+                        <span class="nav__text">Nosotros</span>
+                    </a>
+                    <a href="carrito.html" class="nav__item nav__item--active">
+                        <i class="fas fa-shopping-cart nav__icon"></i>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <h1 class="main__title">React JS</h1>
+
+        <section class="product container">
+            <figure class="product__figure">
+                <img src="img/3.jpg" alt="Camiseta React JS" class="product__img">
+            </figure>
+
+            <div class="product__content">
+                <p class="product__desc">
+                    Maecenas consectetur ultricies mi vel venenatis. Curabitur risus tellus, congue non tellus at,
+                    semper dapibus turpis. Duis pellentesque, risus sit amet placerat porttitor, tortor augue volutpat
+                    ante, non dignissim odio ligula at arcu.
+                </p>
+
+                <form class="product__form">
+                    <select class="product__input">
+                        <option disabled selected>-- Seleccionar Talla --</option>
+                        <option>Chica</option>
+                        <option>Mediana</option>
+                        <option>Grande</option>
+                    </select>
+
+                    <input type="number" class="product__input" placeholder="Cantidad" min="1">
+
+                    <input type="submit" class="product__submit" value="Agregar al carrito">
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__title">
+                FRONTEND STORE - TODOS LOS DERECHOS RESERVADOS &copy; 2021
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

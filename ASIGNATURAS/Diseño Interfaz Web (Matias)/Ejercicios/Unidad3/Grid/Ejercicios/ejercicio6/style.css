@@ -66,7 +66,6 @@ h1, h2, h3, .titulo-principal {
 .nav {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: auto;
     text-align: center;
     gap: 5px;
 }
@@ -75,14 +74,13 @@ h1, h2, h3, .titulo-principal {
 }
 .item1 {
     color: var(--amarillo);
+    margin-right: 25px;
 }
 .item2 {
     color: var(--blanco);
 }
 .icono1 {
     color: var(--blanco);
-    margin: 5px;
-    margin-left: 5px;
 }
 /* ------------------------------- */
 /* ------------------------------- */
@@ -98,7 +96,10 @@ h1, h2, h3, .titulo-principal {
 .articles__container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
+    grid-template-rows: repeat(9, auto);
+    max-width: 700px;
+    justify-self: center;
+    gap: 10px;
 }
 .article__img {
     width: 240px;
@@ -121,3 +122,71 @@ h1, h2, h3, .titulo-principal {
     text-align: center;
     color: var(--amarillo);
 }
+.article-middle {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 100%;
+    grid-column: 1/3;
+    grid-row: 2/2;
+    height: 200px;
+}
+.article-middle2 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 100%;
+    grid-column: 1/3;
+    grid-row: 8/8;
+    height: 200px;
+}
+/* ------------------------------- */
+/* ------------------------------- */
+
+/* FOOTER */
+
+/* ------------------------------- */
+.footer {
+    background-color: var(--morado);
+    margin-top: 10px;
+    padding: 25px;
+    color: var(--blanco);
+}
+.footer-title {
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    .articles__container {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: repeat(6, auto);
+    }
+    .article-middle {
+        grid-column: 1/3;
+        grid-row: 2/3;
+        height: 330px;
+        margin: 0 auto;
+    }
+    .article-middle2 {
+        grid-column: 2/4;
+        grid-row: 5/5;
+        height: 330px;
+        margin: 0 auto;
+    }
+}
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+/* ------------------------------- */
+
+

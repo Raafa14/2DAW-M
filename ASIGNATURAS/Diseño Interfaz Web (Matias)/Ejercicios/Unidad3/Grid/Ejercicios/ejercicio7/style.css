@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* --------------------------------------------- */
+/* Variables */
+:root {
+    --azul: #037bc0;
+    --verdeBotones: #8cbc00;
+    --verdeHover: #769c02;
+}
+/* --------------------------------------------- */
+/* Tipografia utilizada */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('fonts/PlayfairDisplay-Regular.ttf') format('truetype'); /* Revisa el nombre exacto de tu archivo */
+}
+@font-face {
+  font-family: 'Raleway';
+  src: url('fonts/Raleway-Regular.ttf') format('truetype'); /* Revisa el nombre exacto de tu archivo */
+}
+body {
+    font-family: 'Raleway', sans-serif;
+}
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+/* --------------------------------------------- */
+/* Clases reutilizables */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* --------------------------------------------- */
+/* Tamaño texto */
+body {
+    font-size: 1.6rem;
+    line-height: 2;
+}
+h1 {
+    font-size: 3.8rem;
+}
+h2 {
+    font-size: 3.2rem;
+}
+h3 {
+    font-size: 2.4rem;
+}
+/* --------------------------------------------- */
