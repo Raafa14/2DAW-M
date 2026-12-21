@@ -1,20 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
     <header class="header">
         <div class="header__container">
 
-            <h1 class="header__title">
-                Tienda Muebles
-            </h1>
-            <nav class="header__nav">
+            <h1 class="header__title">Tienda <span class="header__title--azul">Muebles</span> </h1>
+
+            <hr>
+            <nav class="header__nav container">
                 <a href="#" class="header__link">Inicio</a>
                 <a href="#" class="header__link">Nosotros</a>
                 <a href="#" class="header__link">Tienda</a>
@@ -24,8 +26,165 @@
             </nav>
 
         </div>
+        <figure class="header__img">
+            <img src="img/principal.jpg" class="header__img img">
+        </figure>
     </header>
+
+    <main class="main">
+
+        <section class="category container">
+            <h2 class="category__title">Categorías de Productos</h2>
+
+            <div class="category__card">
+                <figure class="category__figure">
+                    <img src="img/categoria1.jpg" class="category__img img">
+                </figure>
+                <p class="category__name">Oficina</p>
+            </div>
+            <div class="category__card">
+                <figure class="category__figure">
+                    <img src="img/categoria2.jpg" class="category__img img">
+                </figure>
+                <p class="category__name">Hogar</p>
+            </div>
+            <div class="category__card">
+                <figure class="category__figure">
+                    <img src="img/categoria3.jpg" class="category__img img">
+                </figure>
+                <p class="category__name">Cocina</p>
+            </div>
+
+        </section>
+
+        <section class="about">
+            <figure class="about__figure">
+                <img src="img/nosotros.jpg" class="about__img img">
+            </figure>
+            <div class="about__us">
+                <h2 class="about__title">Sobre Nosotros</h2>
+                <p class="about__text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                    Ut labore et dolore magna aliqua, enim ad minim veniam, quis nostrud exercitation.
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat, duis aute irure dolor.
+                    In reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+            </div>
+        </section>
+
+        <section class="products container">
+            <h2 class="products__title">Nuestros Productos</h2>
+       
+            <article class="products__card products__card--1">
+                <figure class="products__figure">
+                    <img src="img/producto1.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 1</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+            <article class="products__card products__card--2">
+                <figure class="products__figure">
+                    <img src="img/producto2.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 2</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+            <article class="products__card products__card--3">
+                <figure class="products__figure">
+                    <img src="img/producto3.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 3</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+            <article class="products__card products__card--4">
+                <figure class="products__figure">
+                    <img src="img/producto4.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 4</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+            <article class="products__card products__card--5">
+                <figure class="products__figure">
+                    <img src="img/producto5.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 5</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+            <article class="products__card products__card--6">
+                <figure class="products__figure">
+                    <img src="img/producto6.jpg" class="products__img img">
+                </figure>
+                <div class="products__info">
+                    <h3 class="info__title">Producto 6</h3>
+                    <p class="info__text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                    <p class="info__price">10000€</p>
+                    <button type="button" class="info__btn">AGREGAR AL CARRITO</button>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+    <hr>
+    <footer class="footer container">
+        <div class="footer__category">
+            <h3>Categorías</h3>
+            <nav class="footer__nav">
+                <a href="#" class="footer__item">Cocina</a>
+                <a href="#" class="footer__item">Oficina</a>
+                <a href="#" class="footer__item">Jardin</a>
+                <a href="#" class="footer__item">Cochera</a>
+                <a href="#" class="footer__item">Dormitorios</a>
+            </nav>
+        </div>
+        <div class="footer__category">
+            <h3>Sobre nosotros</h3>
+            <nav class="footer__nav">
+                <a href="#" class="footer__item">Nuestra Historio</a>
+                <a href="#" class="footer__item">Mision, Visión y Valores</a>
+                <a href="#" class="footer__item">Carreras</a>
+                <a href="#" class="footer__item">Política de Privacidad</a>
+                <a href="#" class="footer__item">Términos del Servicio</a>
+            </nav>
+        </div>
+        <div class="footer__category">
+            <h3>Soporte</h3>
+            <nav class="footer__nav">
+                <a href="#" class="footer__item">Preguntas Frecuentes</a>
+                <a href="#" class="footer__item">Ayuda en línea</a>
+                <a href="#" class="footer__item">Confianza y Seguridad</a>
+            </nav>
+        </div>
+
+        <p class="footer__text">Todos los derechos Reservados, TiendaMuebles</p>
+    </footer>
 
 
 </body>
+
 </html>
